@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zombie Street - İndir</title>
+<meta name="description" content="Siyah, beyaz ve çok kırmızı bir zombi oyunu. Android'de erken erişimde, 3 adımda indir.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="Zombie Street - Erken erişimi indir">
+<meta property="og:description" content="Siyah, beyaz ve çok kırmızı bir zombi oyunu. Android'de erken erişimde, 3 adımda indir.">
+<meta property="og:image" content="https://phalascar.github.io/zombie-street/paylas.jpg">
+<meta property="og:url" content="https://phalascar.github.io/zombie-street/">
+<meta property="og:type" content="website">
+<link rel="icon" href="ikon.png">
+<link rel="apple-touch-icon" href="ikon.png">
+<link rel="preload" href="Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+@font-face { font-family: Anton; src: url(Anton-Regular.ttf); font-display: swap }
+@font-face { font-family: Barlow; font-weight: 600; src: url(BarlowCondensed-SemiBold.ttf); font-display: swap }
+@font-face { font-family: Barlow; font-weight: 700; src: url(BarlowCondensed-Bold.ttf); font-display: swap }
+:root { --ink: #0a0a0a; --paper: #ece6da; --dim: #b9b3a4; --red: #c81e18; color-scheme: dark }
+* { box-sizing: border-box; margin: 0 }
+html { -webkit-text-size-adjust: 100% }
+body { background: var(--ink); color: var(--paper); font: 600 20px/1.35 Barlow, "Arial Narrow", sans-serif; overflow-x: hidden }
+main { max-width: 480px; margin: 0 auto; padding: 22px 18px 40px }
+a { color: inherit }
+:focus-visible { outline: 4px solid #fff; outline-offset: 3px }
+
+h1 { font: 400 clamp(46px, 15.8vw, 78px)/1.08 Anton, Impact, sans-serif; text-align: center; white-space: nowrap; transform: rotate(-2deg) }
+.lead { text-align: center; color: var(--dim); font-size: 21px; text-wrap: balance }
+.phone { margin: 18px 4px 10px 0; border: 3px solid var(--paper); border-radius: 22px; padding: 6px; background: #050505; box-shadow: 6px 7px 0 var(--red); transform: rotate(-1.5deg) }
+.phone video { display: block; width: 100%; aspect-ratio: 960 / 444; object-fit: cover; border-radius: 14px; background: #111 url(oyun.jpg) center / cover }
+.facts { text-align: center; text-wrap: balance; font-weight: 700; margin-top: 20px }
+
+h2 { font: 400 34px/1.2 Anton, Impact, sans-serif; margin: 30px 0 4px }
+.same { color: var(--dim); margin-bottom: 16px }
+.same b { color: var(--paper) }
+ol { list-style: none; padding: 0; display: grid; gap: 14px }
+.step { display: grid; grid-template-columns: 54px 1fr; align-items: center; gap: 4px 12px; background: var(--paper); color: var(--ink); border-radius: 8px; padding: 14px 16px 16px; text-decoration: none }
+.num { grid-row: 1 / 3; font: 400 58px/1 Anton, Impact, sans-serif; text-align: center; padding-bottom: 6px }
+.step strong { font: 400 29px/1.2 Anton, Impact, sans-serif }
+.step span:last-child { line-height: 1.25 }
+.step.now { background: var(--red); color: #fff }
+.step.done { background: transparent; color: var(--dim); box-shadow: inset 0 0 0 2px #4b4740 }
+.step:active { transform: translateY(2px) }
+
+.note { border: 2px solid var(--red); border-radius: 8px; padding: 12px 14px; margin-top: 22px }
+details { margin-top: 26px; border-top: 2px solid #35322d; padding-top: 14px }
+summary { font-weight: 700; cursor: pointer; padding: 6px 0 }
+details ul { padding-left: 20px; margin-top: 6px; color: var(--dim); display: grid; gap: 8px }
+button { font: 700 20px/1 Barlow, sans-serif; color: var(--ink); background: var(--paper); border: 0; border-radius: 8px; padding: 13px 18px; margin-top: 12px; cursor: pointer }
+footer { margin-top: 30px; text-align: center; color: var(--dim); font-size: 17px }
+[hidden] { display: none !important }
+</style>
+</head>
+<body>
+<main>
+  <h1>ZOMBIE STREET</h1>
+  <p class="lead">Siyah, beyaz ve çok kırmızı bir zombi oyunu.</p>
+  <div class="phone"><video src="oyun.mp4" poster="oyun.jpg" autoplay muted loop playsinline aria-label="Oyundan bir an: sokakta zombilere ateş eden oyuncu"></video></div>
+  <p class="facts">Mobil oyun. Android'de erken erişimde, ücretsiz.</p>
+
+  <p class="note" id="iphone" hidden>Oyun şimdilik yalnızca Android telefonlarda çalışıyor. iPhone sürümü yok.</p>
+  <p class="note" id="desk" hidden>Oyunu yükleyeceğin Android telefonda bu sayfayı aç.</p>
+
+  <h2>3 ADIMDA İNDİR</h2>
+  <p class="same">Üçünde de <b>aynı Google hesabını</b> kullan.</p>
+  <ol>
+    <li><a class="step" data-app="com.android.chrome" href="https://groups.google.com/g/zombie-street-test"><span class="num">1</span><strong>GRUBA KATIL</strong><span>“Gruba katıl”a bas.</span></a></li>
+    <li><a class="step" data-app="com.android.chrome" href="https://play.google.com/apps/testing/com.phalascar.zombiestreet"><span class="num">2</span><strong>TESTÇİ OL</strong><span>“Test kullanıcısı ol”a bas.</span></a></li>
+    <li><a class="step" data-app="com.android.vending" href="https://play.google.com/store/apps/details?id=com.phalascar.zombiestreet"><span class="num">3</span><strong>OYUNU YÜKLE</strong><span>Google Play'de “Yükle”ye bas.</span></a></li>
+  </ol>
+
+  <details id="help">
+    <summary>Olmadı mı? “Öğe bulunamadı” mı diyor?</summary>
+    <ul>
+      <li>Play Store'da sağ üstteki hesap, gruba katıldığın hesapla aynı olmalı. Değilse oradan değiştir.</li>
+      <li>1 ve 2. adımı yeni yaptıysan birkaç dakika bekle, sonra 3. adımı tekrar dene.</li>
+      <li>Google giriş yaptırmıyorsa bu sayfayı Chrome'da aç. Instagram ve TikTok'ta: sağ üstteki üç nokta, sonra “Tarayıcıda aç”.</li>
+    </ul>
+    <button type="button" id="copy">Sayfanın linkini kopyala</button>
+  </details>
+
+  <footer>
+    <p>Google, erken erişimdeki oyunları yalnızca test grubundakilere gösteriyor. Grup bunun için.</p>
+    <p style="margin-top:10px"><a href="https://phalascar.github.io/zombi-oyun/gizlilik/">Gizlilik politikası</a></p>
+  </footer>
+</main>
+<script>
+const ua = navigator.userAgent, android = /Android/i.test(ua);
+// the browsers inside Instagram, Facebook and TikTok: Google often refuses to sign people in there, so the steps open in Chrome and Play
+const inApp = /Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok|Bytedance|; wv\)/i.test(ua);
+document.getElementById('iphone').hidden = !/iPhone|iPad|iPod/.test(ua);
+document.getElementById('desk').hidden = android || /iPhone|iPad|iPod/.test(ua);
+
+const steps = [...document.querySelectorAll('.step')];
+let done = 0; try { done = +localStorage.getItem('adim') || 0 } catch {}
+const paint = () => steps.forEach((s, i) => {
+  s.classList.toggle('done', i < done); s.classList.toggle('now', i === Math.min(done, 2));
+  s.querySelector('.num').textContent = i < done && i < 2 ? '✓' : i + 1;
+});
+steps.forEach((s, i) => {
+  if (android && inApp) s.href = s.href.replace('https://', 'intent://') + '#Intent;scheme=https;action=android.intent.action.VIEW;package=' + s.dataset.app + ';S.browser_fallback_url=' + encodeURIComponent(s.href) + ';end';
+  s.addEventListener('click', () => { done = Math.max(done, Math.min(i + 1, 2)); try { localStorage.setItem('adim', done) } catch {} setTimeout(paint, 400) });
+});
+paint();
+
+document.getElementById('copy').addEventListener('click', async e => {
+  const url = location.href.split(/[?#]/)[0];
+  try { await navigator.clipboard.writeText(url); e.target.textContent = 'Kopyalandı' }
+  catch { prompt('Linki kopyala:', url) }
+});
+</script>
+</body>
+</html>
